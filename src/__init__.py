@@ -1,0 +1,1 @@
+"""CampusIQ university FAQ assistant."""
