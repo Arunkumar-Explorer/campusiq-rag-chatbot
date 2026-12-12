@@ -39,8 +39,8 @@ def run():
     passed = correct_retrieval = accepted = refused = calls = 0
     positives = sum(row is not None for _, _, row, _ in CASES)
     for number, (kind, question, row, expected) in enumerate(CASES, 1):
-        top = [h.record.id for h in bot.search.find(question)]
         reply = bot.ask(question)
+        top = [h.record.id for h in reply.candidates]
         calls += int(reply.used_model)
         citations = [h.record.id for h in reply.sources]
         if row is None:

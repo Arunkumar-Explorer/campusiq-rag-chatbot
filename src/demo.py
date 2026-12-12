@@ -18,9 +18,9 @@ def demo(questions):
         start = time.perf_counter()
         print("\n3. Question:", question)
         print(f"4. FAISS top matches (minimum cosine similarity {MIN_SCORE}):")
-        for hit in search.find(question):
-            print(f"   FAQ {hit.record.id:03d}  {hit.score:.3f}  {hit.record.question[:88]}")
         result = bot.ask(question)
+        for hit in result.candidates:
+            print(f"   FAQ {hit.record.id:03d}  {hit.score:.3f}  {hit.record.question[:88]}")
         print("5. Generation:", "called the LLM" if result.used_model else "skipped for weak evidence")
         print("6. Answer:", result.text)
         print("   Cited IDs:", [h.record.id for h in result.sources])
