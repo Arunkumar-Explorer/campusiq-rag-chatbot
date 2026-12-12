@@ -34,7 +34,7 @@ def documents(record: Record, tokenizer, max_length: int):
     room = max_length - len(tokenizer.encode(prefix)) - 2
     if room < 32:
         raise ValueError(f"FAQ {record.id} question is too long for the embedding model.")
-    offsets = tokenizer(record.answer, add_special_tokens=False, return_offsets_mapping=True)[
+    offsets = tokenizer(record.answer, add_special_tokens=False, return_offsets_mapping=True, verbose=False)[
         "offset_mapping"
     ]
     for start in range(0, len(offsets), room - 24):

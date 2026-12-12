@@ -1,3 +1,7 @@
+--find-links https://abetlen.github.io/llama-cpp-python/whl/cpu/llama-cpp-python/
+--only-binary llama-cpp-python
+llama-cpp-python==0.3.19
+huggingface-hub==0.36.2
 numpy==2.2.6
 pandas==2.3.3
 faiss-cpu==1.12.0
