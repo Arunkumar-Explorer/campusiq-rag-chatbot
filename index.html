@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#155d52">
+<title>CampusIQ · University FAQ</title>
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="search.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="brand"><img src="logo.svg" alt="" width="42" height="42">CampusIQ</div>
+<span class="label">Browser demo &nbsp; / &nbsp; 250 FAQs</span>
+<button id="clear"><span aria-hidden="true">＋</span> New chat</button></header>
+<main>
+<section id="home">
+<div class="hero">
+<img src="campus.svg" alt=""><div>
+<div class="eyebrow">Saint Mary’s University</div>
+<h1>Ask CampusIQ</h1>
+<p>Find answers about your studies and campus life, straight from the university FAQ.</p>
+</div></div>
+<h2>Try a question</h2>
+<div id="suggest">
+<button><svg viewBox="0 0 24 24"><rect x="3" y="5" height="16" width="18" rx="3"/><path d="M3 10h18M7 3v4m10-4v4M7 14h2m3 0h2m-7 3h2"/></svg>Where is the exam schedule posted?</button>
+<button><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6m4-2v7"/></svg>How many credits can a transfer student bring to SMU?</button>
+<button><svg viewBox="0 0 24 24"><path d="M4 16L17 3l4 4-13 13-5 1zM14 6l4 4M4 16l4 4"/></svg>Where can I get help writing an essay?</button>
+<button><svg viewBox="0 0 24 24"><path d="M2 9h20L12 3zM3 21h18M6 12v6m6-6v6m6-6v6"/></svg>How early should I book a campus tour?</button>
+</div>
+<p class="note">Each answer includes its source. The FAQ is a historical snapshot and may be out of date.</p>
+</section>
+<section id="chat" aria-live="polite" hidden><div class="eyebrow">Saint Mary’s University &nbsp; / &nbsp; FAQ assistant</div></section>
+</main>
+<footer>
+<div id="status" role="status"></div>
+<form><input type="text" required maxlength="500" autocomplete="off" placeholder="Ask a university question…" aria-label="Ask a university question"><button aria-label="Send question"><svg viewBox="0 0 24 24"><path d="m4 4 17 8-17 8 2-8zM6 12h14"/></svg></button></form>
+<div class="links"><a href="https://github.com/Arunkumar-Explorer/campusiq-rag-chatbot" target="_blank" rel="noopener">View Python project ↗</a><button id="about">About this demo</button></div>
+</footer>
+<dialog><button id="close" aria-label="Close">×</button><h2>About CampusIQ</h2>
+<p>This browser edition searches a snapshot of 250 Saint Mary’s University FAQs. Questions stay on your device. Ask one complete question at a time.</p>
+<p>MiniLM compares your question with indexed FAQs. The app selects sentences directly from a matching answer and shows the original text. If the model cannot load, it uses keyword search.</p>
+<p>The <a href="https://github.com/Arunkumar-Explorer/campusiq-rag-chatbot">full Streamlit project</a> runs FAISS and Qwen in Python. This demo does not run Qwen on your device.</p>
+<p><a href="DATA.txt">FAQ attribution</a> · <a href="LICENSES.txt">Model and runtime licenses</a></p></dialog>
+</body></html>

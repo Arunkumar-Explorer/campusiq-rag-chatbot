@@ -1,0 +1,65 @@
+*{box-sizing:border-box}
+:root{font:16px/1.55 'Segoe UI',Arial,sans-serif;color:#183d36;background:#f8faf9;--green:#155d52;--line:#d4e3dc}
+body{margin:auto;width:min(986px,92%);min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+button,input{font:inherit;color:inherit}
+button{display:flex;align-items:center;justify-content:center;gap:10px;background:white;border:1px solid var(--line);border-radius:16px;cursor:pointer}
+button:hover{background:#edf7f2;border-color:#478c7c}
+a{color:var(--green)}
+header,.brand,.links,form{display:flex;align-items:center}
+header{padding:22px 0;border-bottom:1px solid var(--line);margin-bottom:26px;gap:24px}
+.brand{gap:10px;font-weight:700;font-size:25px;color:#144f45;letter-spacing:-1px}
+.label,.links,.note,#status{font-size:14px;color:#536f67}
+.label:before{content:"";display:inline-block;width:7px;height:7px;border-radius:100%;background:#259b74;margin-right:8px}
+#clear{margin-left:auto;border-radius:24px;padding:6px 17px;border-color:#accbc0;color:#155d52}
+#clear span{font-size:20px}
+.hero{background:linear-gradient(100deg,#e2f2e9,#cce8df);position:relative;border-radius:24px;overflow:hidden;display:flex;align-items:center;min-height:clamp(212px,29vh,285px);padding:32px 4.5%}
+.hero img{position:absolute;width:54%;bottom:0;right:0;mask-image:linear-gradient(90deg,transparent,#000 13%)}
+.hero>div{position:relative;width:51%}
+.eyebrow{text-transform:uppercase;letter-spacing:1.85px;font-size:12px;font-weight:700;color:#267362}
+h1{font:normal clamp(38px,5vw,62px)/1.09 Georgia,serif;color:#124d43;letter-spacing:-2px;margin:12px 0}
+.hero p{margin:0;max-width:370px;font-size:17px;color:#435d56}
+h2{font-size:20px;margin:25px 0 12px;letter-spacing:-.4px}
+#suggest{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#suggest button{text-align:left;justify-content:flex-start;min-height:66px;padding:12px 18px;font-size:15px}
+svg{width:23px;flex-shrink:0;fill:none;stroke:currentColor;stroke-linejoin:round;stroke-linecap:round;stroke-width:1.7}
+#suggest svg{color:#267362}
+footer{position:sticky;bottom:0;background:linear-gradient(#f8faf900,#f8faf9 15%);margin-top:auto;padding:20px 0 10px}
+form{background:white;border:1px solid #a9cbbf;box-shadow:0 4px 22px #173a2c0d;border-radius:23px;padding:9px 12px}
+form:focus-within{border-color:#267362}
+input{flex:1;min-width:0;background:transparent;padding:7px 8px;border:none;outline:none}
+form button{background:#155d52;color:#fff;border:0;height:42px;width:42px;border-radius:14px}
+form button:hover{background:#21766a}
+.links{justify-content:space-between;margin:8px 5px 0;font-size:13px}
+.links a,.links button{padding:0;text-decoration:none;color:inherit;background:none;border:none}
+.links a:hover,.links button:hover{text-decoration:underline}
+dialog{color:inherit;border-radius:18px;border:1px solid var(--line);width:min(92%,520px);padding:20px 30px}
+dialog::backdrop{background:#15383155}
+#close{float:right;font-size:20px;width:36px;height:36px}
+#status:not(:empty){padding:4px 8px 9px}
+#chat{overflow-wrap:anywhere}
+.ask{width:fit-content;max-width:90%;margin:26px 0 18px auto;color:white;background:var(--green);padding:13px 20px;border-radius:20px 20px 4px 20px}
+#chat .brand{font-size:17px;letter-spacing:-.5px}
+#chat img{width:31px;height:31px}
+.answer{margin:10px 0 16px;max-width:820px;font-size:18px;line-height:1.6}
+details{padding:11px 16px;border-radius:14px;background:white;border:1px solid var(--line);margin-bottom:9px}
+summary{color:#246551;cursor:pointer;font-weight:500}
+details p{margin:10px 0}
+details .rank{border-top:1px solid var(--line);padding-top:9px}
+@media(max-width:700px){
+header{margin-bottom:16px;padding:14px 0;gap:0}
+.brand{font-size:22px;gap:6px}
+.brand img{width:35px;height:35px}
+.label{display:none}
+#clear{padding:4px 11px;font-size:14px;gap:3px}
+.hero{align-items:flex-start;padding:23px 21px 116px}
+.hero>div{width:100%}
+.hero img{width:250px;right:0}
+.hero p{font-size:15px}
+h1{margin:8px 0}
+h2{margin:15px 0 9px}
+#suggest{grid-template-columns:1fr;gap:8px}
+#suggest button{min-height:52px;padding:9px 12px}
+.note{font-size:13px}
+footer{padding:10px 0}
+form{padding:6px}
+}
